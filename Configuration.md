@@ -1,28 +1,28 @@
 ## Contents
-* Bot Token
-* Use ID For Roles
-* Add and Remove Roles
-* Add Roles
-* Limited Add Roles
-* Whitelisted Roles
-* Banned Roles
-* Target Text Channels
-* Use Easy Whitelist
-* Whitelisted Roles Auto Add
-* Whitelisted Roles Auto Remove
-* Limited Whitelist Enabled
-* On Ban Events
-* Max Whitelist Amount
-* Username Validation
-* Removed List Enabled
-* Use Custom Messages
-* Use Custom Prefixes
-* Show Player Skin on Whitelist
-* Show Player Count
-* Show Vanished Players in Player Count
-* Add In-Game Add and Removes To List
-* Assign Permissions with Ultra Permissions
-* Use On Whitelist Commands
+* [Bot Token](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#bot-token)
+* [Use ID For Role](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#use-id-for-roles)
+* [Add and Remove Roles](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#add-and-remove-roles)
+* [Add Roles](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#add-roles)
+* [Limited Add Roles](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#limited-add-roles)
+* [Whitelisted Roles](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#whitelisted-roles)
+* [Banned Roles](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#banned-roles-premium-only)
+* [Target Text Channels](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#target-text-channels)
+* [Use Easy Whitelist](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#use-easy-whitelist)
+* [Whitelisted Roles Auto Add](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#whitelisted-roles-auto-add)
+* [Whitelisted Roles Auto Remove](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#whitelisted-roles-auto-remove)
+* [Limited Whitelist Enabled](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#limited-whitelist-enabled)
+* [On Ban Events](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#on-ban-events-premium-only)
+* [Max Whitelist Amount](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#max-whitelist-amount)
+* [Username Validation](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#username-validation)
+* [Removed List Enabled](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#removed-list-enabled)
+* [Use Custom Messages](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#use-custom-messages)
+* [Use Custom Prefixes](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#use-custom-prefixes)
+* [Show Player Skin on Whitelist](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#show-player-skin-on-whitelist)
+* [Show Player Count](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#show-player-count)
+* [Show Vanished Players in Player Count](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#show-vanished-players-in-player-count)
+* [Add In-Game Add and Removes To List](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#add-in-game-add-and-removes-to-list-premium-only)
+* [Assign Permissions with Ultra Permissions](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#assign-permissions-with-ultra-permissions-premium-only)
+* [Use On Whitelist Commands](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#use-on-whitelist-commands-premium-only)
 
 ## Main Configuration File Location and Generation
 

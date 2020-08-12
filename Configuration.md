@@ -1,6 +1,6 @@
 ## Contents
 * [Bot Token](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#bot-token)
-* [Use ID For Role](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#use-id-for-roles)
+* [Use ID For Roles](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#use-id-for-roles)
 * [Add and Remove Roles](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#add-and-remove-roles)
 * [Add Roles](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#add-roles)
 * [Limited Add Roles](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#limited-add-roles)

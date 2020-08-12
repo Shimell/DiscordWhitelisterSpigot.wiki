@@ -24,6 +24,8 @@
 * [Assign Permissions with Ultra Permissions](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#assign-permissions-with-ultra-permissions-premium-only)
 * [Use On Whitelist Commands](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#use-on-whitelist-commands-premium-only)
 
+***
+
 ## Main Configuration File Location and Generation
 
 To generate the main configuration file the plugin must be ran at least once, once this is done the location of the file will be: `server-root/plugins/DiscordWhitelister/discord-whitelister.yml`
@@ -253,11 +255,3 @@ on-whitelist-commands:
 - CONSOLE:gamemode adventure %PLAYER%
 - CONSOLE:say hello testing
 ```
-
-
-
-
-
-
-
-

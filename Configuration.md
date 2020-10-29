@@ -22,7 +22,7 @@
 * [Show Vanished Players in Player Count](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#show-vanished-players-in-player-count)
 * [Add In-Game Add and Removes To List](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#add-in-game-add-and-removes-to-list-premium-only)
 * [Assign Permissions with Ultra Permissions](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#assign-permissions-with-ultra-permissions-premium-only)
-* [Use On Whitelist Commands](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#use-on-whitelist-commands-premium-only)
+* [Use On Whitelist Commands](https://github.com/JoeShimell/DiscordWhitelisterSpigot/wiki/Configuration#use-on-whitelist-commands)
 
 ***
 

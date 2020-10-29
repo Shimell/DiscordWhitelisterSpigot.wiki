@@ -82,7 +82,7 @@ whitelisted-roles:
 
 Any role set in `whitelisted-roles` will be automatically assigned to the user if they are in any of the `limited-add-roles` on whitelist success.
 
-## Banned Roles [Premium Only]
+## Banned Roles
 ```yaml
 banned-roles:
 - Banned
@@ -124,7 +124,7 @@ whitelisted-role-auto-remove: false
 ```
 **Accepts true or false (default: false). Requires `limited-whitelist-enabled` to be set to true.**
 
-Automatically removes any `whitelisted-roles` from a Discord user if a user in any of the `add-remove-roles` removes any of their registered Minecraft usernames through the bot. The bot also removes any `whitelisted-roles` if any of their linked Minecraft names are removed in-game when `add-in-game-adds-and-removes-to-list` is enabled (Premium only).
+Automatically removes any `whitelisted-roles` from a Discord user if a user in any of the `add-remove-roles` removes any of their registered Minecraft usernames through the bot. The bot also removes any `whitelisted-roles` if any of their linked Minecraft names are removed in-game when `add-in-game-adds-and-removes-to-list` is enabled.
 
 ## Limited Whitelist Enabled
 ```yaml
@@ -134,7 +134,7 @@ limited-whitelist-enabled: true
 
 Enables the `limited-add-roles` which allows users under any of these roles to whitelist themselves a limited amount of times. This is highly recommended as it links the users Discord ID to their whitelisted username(s); this allows a lot more features to be enabled.
 
-## On Ban Events [Premium Only]
+## On Ban Events
 ```yaml
 use-on-ban-events: false
 ```
@@ -216,7 +216,7 @@ show-vanished-players-in-player-count: false
 
 When enabled, users in-game with any joinvanished permissions (including `discordsrv.silentjoin` & `discordsrv.silentquit`) will be added to the player count.
 
-## Add In-Game Add and Removes To List [Premium Only]
+## Add In-Game Add and Removes To List
 ```yaml
 add-in-game-adds-and-removes-to-list: true
 ```
@@ -224,7 +224,7 @@ add-in-game-adds-and-removes-to-list: true
 
 When enabled, the bot listens for vanilla or easy whitelist add/remove commands. When someone is removed they are added to a store called `in-game-removed-list.yml`. This means users in Discord cannot re-add users that have been removed in-game (not through the bot). When a user is added in-game and is located in either removed lists (`removed-list.yml` & `in-game-removed-list.yml`) they will be removed from said lists automatically.
 
-## Assign Permissions with Ultra Permissions [Premium Only]
+## Assign Permissions with Ultra Permissions
 ```yaml
 assign-perms-with-ultra-perms: false
 ```
@@ -238,7 +238,7 @@ perms-on-whitelist:
 - bukkit.command.tps
 ```
 
-## Use On Whitelist Commands [Premium Only]
+## Use On Whitelist Commands
 ```yaml
 use-on-whitelist-commands: false
 ```
